@@ -1,0 +1,6 @@
+Model,CV Mean Accuracy,CV Std
+SVM (RBF),0.9667,0.0167
+Logistic Regression,0.9583,0.0264
+K-Nearest Neighbors,0.9583,0.0264
+Decision Tree,0.95,0.0167
+Random Forest,0.95,0.0312
