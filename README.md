@@ -78,6 +78,6 @@ Example output: `Predicted species: setosa`
 🛠 Tech Stack
 Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Joblib
 👤 Author
-<Your Name> — CodeAlpha Data Science Intern
-LinkedIn · GitHub
+<Joel Gaikwad> — CodeAlpha Data Science Intern
+LinkedIn · GitHub-unknownjoel101-stack
 #CodeAlpha #DataScience #MachineLearning
